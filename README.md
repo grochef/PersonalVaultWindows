@@ -4,7 +4,7 @@ Personal Vault stores records in an encrypted local vault. Pair it with [Persona
 
 ## Downloads
 
-This is the public distribution repository. No installer has been published here yet. Future production builds, checksums and version notes will appear under [Releases](https://github.com/grochef/PersonalVaultWindows/releases).
+[Download the latest Production installer, checksums and release notes](https://github.com/grochef/PersonalVaultWindows/releases/latest).
 
 ## Requirements
 
